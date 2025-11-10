@@ -1,0 +1,46 @@
+<div style="max-height: 900px; position: fixed; right: 25px; top: 25px; z-index: 9999;">
+  <img src="https://img1.picmix.com/output/stamp/normal/7/8/6/9/2549687_af4d7.gif" height="200"/>
+</div>
+
+<div style="max-height: 900px; position: fixed; left: 25px; top: 25px; z-index: 9999;">
+  <img src="https://i.pinimg.com/originals/0b/47/ef/0b47ef5b8e6762dc54c5cdefb70e9c31.gif" height="100"/>
+</div>
+
+<div style="max-height: 900px; position: fixed; right: 100px; bottom: 100px; z-index: 9999;">
+  <img src="https://img1.picmix.com/output/stamp/normal/9/7/8/9/2489879_7fa63.gif" height="175"/>
+</div>
+
+
+<div style="max-height: 900px; position: fixed; right: 250px; middle: 250px; z-index: 9999;">
+  <img src="https://i.pinimg.com/originals/f1/cd/5d/f1cd5db930b219dbe0c907cce5d1013d.gif" height="200"/>
+</div>
+
+<div style="max-height: 900px; position: fixed; left: 250px; middle: 250px; z-index: 9999;">
+  <img src="https://img1.picmix.com/output/stamp/normal/4/9/4/2/2512494_47f2a.gif" height="300"/>
+</div>
+
+<div style="max-height: 900px; position: fixed; left: 25px; bottom: 250px; z-index: 9999;">
+  <img src="https://img1.picmix.com/output/stamp/thumb/6/1/5/2/2592516_ec00d.gif" height="150"/>
+</div>
+
+<div style="max-height: 900px; position: fixed; right: 250px; top: 250px; z-index: 9999;">
+  <img src="https://img1a.picmix.com/output/stamp/thumb/4/1/5/9/2429514_e59a3.gif" height="100"/>
+</div>
+
+<style>
+
+main {
+background-image: url(https://i.postimg.cc/23TMpfyH/main-1.png);
+background-size: 200px;
+}
+
+
+body {
+background-image: url(https://i.postimg.cc/sMg2VKfb/Design-sem-nome.png);
+background-size: 200px;
+background-attachment: fixed;
+}
+
+
+
+</style>
